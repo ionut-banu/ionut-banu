@@ -1,24 +1,46 @@
-# 💫 About Me:
-I’m Ionut Banu, a seasoned Software Development Engineer with expertise in stream processing, cloud technologies, and data engineering. Over the years, I’ve developed a strong foundation in backend services and scalable application design, constantly pushing the boundaries of data-driven solutions.
+# Ionut Banu
 
-## What do I do?
-I specialize in building and optimizing high-performance software systems, from real-time data processing platforms to robust cloud-based architectures. My technology stack includes tools like Spring Boot, Apache Flink, Kafka, and AWS, which I use to develop efficient, reliable applications. I also contributed to the academic community through published research on topics such as decentralized control systems and genetic algorithms.
+Senior Java developer in Bucharest, Romania. I build backend and stream-processing systems, mostly with Java, Spring Boot, Kafka, Flink and AWS.
 
+I've worked in Java since 2017, on data platforms, financial products and retail software.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ionut-banu-929772120) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@ionutbanu) 
+## Work
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![YAML](https://img.shields.io/badge/yaml-%23ffffff.svg?style=for-the-badge&logo=yaml&logoColor=151515) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![RabbitMQ](https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Couchbase](https://img.shields.io/badge/Couchbase-EA2328?style=for-the-badge&logo=couchbase&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ionut-banu&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=ionut-banu&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ionut-banu&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+- **RWS** (2023 to now): real-time data pipelines with Flink and Kafka, and data warehousing for reporting and analytics. More recently, cloud reporting on AWS and tooling for AI assistants.
+- **GoHenry** (2021 to 2023): built payment links that let relatives contribute to a child's Junior ISA, using Spring Boot, MySQL and RabbitMQ.
+- **American Greetings** (2017 to 2021): led the design and build of a mobile solution for UK merchandisers, with Spring Boot, Couchbase and Kubernetes on AWS. Also led an object detection proof of concept that identified greeting cards on retail displays with 90% precision.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## Projects
 
----
-[![](https://visitcount.itsvg.in/api?id=ionut-banu&icon=0&color=0)](https://visitcount.itsvg.in)
+**[scope-tracer](https://github.com/ionut-banu/scope-tracer)** · Java, JFR, Byte Buddy<br>
+Shows what Java structured concurrency is doing: which tasks ran, which failed, and what got cancelled as a result. It attaches as a Java agent, so your code doesn't change. Published on [Maven Central](https://central.sonatype.com/artifact/com.ionutbanu/scope-tracer-core). [See example reports](https://ionut-banu.github.io/scope-tracer/gallery/).
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**[us-flight-delay-pipeline](https://github.com/ionut-banu/us-flight-delay-pipeline)** · Terraform, Kestra, dbt, BigQuery<br>
+Batch pipeline on Google Cloud that turns more than 21 million US flight records into delay and cancellation trends. [See the dashboard](https://lookerstudio.google.com/s/nM7VK6DLLXI).
+
+**[health-performance-rag](https://github.com/ionut-banu/health-performance-rag)** · Python, pgvector, Streamlit<br>
+Answers health and performance questions from 337 podcast episodes, citing the episode and timestamp. Combining hybrid search with re-ranking nearly doubled the top-1 hit rate of keyword search (0.17 to 0.33).
+
+**[rulesmith](https://github.com/ionut-banu/rulesmith)** · Python, FastAPI, HTMX<br>
+Web app that checks recurring CSV, JSON and Parquet files against reusable rules and tracks data quality over time.
+
+In progress: **[historian](https://github.com/ionut-banu/historian)**, a SQL query engine over git history, tested by comparing its results with SQLite's.
+
+The flight pipeline, the podcast RAG app and rulesmith were my final projects for DataTalks.Club's [Data Engineering](https://certificate.datatalks.club/dezoomcamp/2026/c7594a40338715380f9cc8f7a7e4015cbf654bc3.pdf), [LLM](https://certificate.datatalks.club/llm-zoomcamp/2026/c7594a40338715380f9cc8f7a7e4015cbf654bc3.pdf) and [AI Dev Tools](https://certificate.datatalks.club/ai-dev-tools/2026/c7594a40338715380f9cc8f7a7e4015cbf654bc3.pdf) Zoomcamps (links go to the certificates).
+
+## Tools I use
+
+- **Backend:** Java, Spring Boot, Python, FastAPI
+- **Data and streaming:** Kafka, Flink, PostgreSQL, MySQL, Redshift, Glue, BigQuery, dbt
+- **Infrastructure:** AWS, Kubernetes, Docker, Terraform
+
+## Research
+
+I have a master's degree in Complex Systems from Politehnica University of Bucharest, and co-authored two papers:
+
+- [Predictive Agent-Based Crowd Model Design Using Decentralized Control Systems](https://doi.org/10.1109/JSYST.2022.3188339), IEEE Systems Journal, 2022
+- [Control System Design for Unicycle Robots Using Genetic Algorithms with Pareto Immunization](https://doi.org/10.1109/CSCS.2019.00016), CSCS 2019
+
+## Contact
+
+[Website](https://ionutbanu.com) · [LinkedIn](https://linkedin.com/in/ionut-banu-929772120) · [Medium](https://ionutbanu.medium.com/)
