@@ -8,7 +8,7 @@ I've worked in Java since 2017, on data platforms, financial products and retail
 
 - **RWS** (2023 to now): real-time data pipelines with Flink and Kafka, and data warehousing for reporting and analytics. More recently, cloud reporting on AWS and tooling for AI assistants.
 - **GoHenry** (2021 to 2023): built payment links that let relatives contribute to a child's Junior ISA, using Spring Boot, MySQL and RabbitMQ.
-- **American Greetings** (2017 to 2021): led the design and build of a mobile solution for UK merchandisers, with Spring Boot, Couchbase and Kubernetes on AWS. Also led an object detection proof of concept that identified greeting cards on retail displays with 90% precision.
+- **American Greetings** (2017 to 2021): helped design and build a mobile solution for UK merchandisers, with Spring Boot, Couchbase and Kubernetes on AWS. Also worked on an object detection proof of concept that identified greeting cards on retail displays with 90% precision.
 
 ## Projects
 
